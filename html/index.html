@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title> Mini Proyecto Tic Tac Toe</title>
+   <link rel="stylesheet" href="../css/estilos.css">
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Bungee&display=swap" rel="stylesheet">
+
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+   <link href="https://fonts.googleapis.com/css2?family=Lilita+One&display=swap" rel="stylesheet">
+
+</head>
+<body>
+  <h1> TIK TAC TOE mpc </h1>
+
+  <div class="contenedorPrincipal">
+    
+    <div class="columnaIzquierda">
+      <label for="modo">Modo de juego:</label>
+      <select id="modo">
+        <option value="pvp">Jugador vs Jugador</option>
+        <option value="ai">Jugador vs CPU</option>
+      </select>
+      
+      
+      
+      <div id="marcador">
+        <p>Jugador X: <span id="puntosX">0</span></p>
+        <p>Jugador O: <span id="puntosO">0</span></p>
+        <p>Empates: <span id="empates">0</span></p>
+      </div>
+    </div>
+
+    <div id="estado">Turno del Jugador X</div>
+
+    
+    <div class="columnaCentro">
+      <div id="tablero">
+        <div class="casilla" data-index="0"></div>
+        <div class="casilla" data-index="1"></div>
+        <div class="casilla" data-index="2"></div>
+        <div class="casilla" data-index="3"></div>
+        <div class="casilla" data-index="4"></div>
+        <div class="casilla" data-index="5"></div>
+        <div class="casilla" data-index="6"></div>
+        <div class="casilla" data-index="7"></div>
+        <div class="casilla" data-index="8"></div>
+      </div>
+    </div>
+
+    
+    <div class="columnaDerecha">
+      <button id="reiniciar">Reiniciar Partida</button>
+      <button id="reiniciarMarcador">Reiniciar Marcador</button>
+    </div>
+  </div>
+
+  
+  <div id="popup">
+    <div class="popupcontenido">
+      <p>¡Bienvenido al juego del Gato!</p>
+      <p></p>
+      <button id="cerrarPopup">Empezar</button>
+    </div>
+  </div>
+  
+
+  <script src="../javascript/index.js"></script>
+</body>
+
+</html>
